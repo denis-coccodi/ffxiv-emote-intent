@@ -15,7 +15,7 @@
 
   <ItemGroup>
     <!-- The versions Dalamud ships (Lumina 7.7, Lumina.Excel 7.5), so the sheets read the same way. -->
-    <PackageReference Include="Lumina" Version="7.7.2" />
+    <PackageReference Include="Lumina" Version="8.0.1" />
     <PackageReference Include="Lumina.Excel" Version="7.5.0" />
   </ItemGroup>
 
